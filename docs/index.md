@@ -5,7 +5,6 @@
 
 #### Interests
 - High Performance Computing (HPC)
-- Distributed Algorithm
 - A fair bit of Networking
 - A bit of Programming Languages Development 
 - Software Development (SWE)
@@ -45,10 +44,6 @@ Developed and maintained the official website for Thai students in Singapore. De
 and streamlined access to exclusive benefits.
 
 ## Researches
-**Distributed System Research Intern - National University of Singapore**
-<br><small> August 2026 - Present 
-</small></br>
-
 
 **Research Student - Kamnoetvidya Science Academy**
 <br><small> Jun 2022 - Oct 2023
