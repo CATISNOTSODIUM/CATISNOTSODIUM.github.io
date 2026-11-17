@@ -14,11 +14,11 @@ theme:
   icon:
     repo: fontawesome/brands/github
   font:
-    text: Inconsolata
+    text: Funnel Sans
   palette:
     - media: "(prefers-color-scheme: light)"
       scheme: default
-      primary: red
+      primary: black
       toggle:
         icon: material/weather-night
         name: Switch to dark mode
@@ -26,7 +26,7 @@ theme:
     # Palette toggle for dark mode
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
-      primary: red
+      primary: white
       toggle:
         icon: material/weather-sunny
         name: Switch to light mode

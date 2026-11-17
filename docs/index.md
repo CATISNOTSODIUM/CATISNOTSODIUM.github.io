@@ -1,16 +1,13 @@
-# Thitiwat K. <span class="cat" title="meow"></span>
+# Thitiwat K.
 
 ## About me  
-> Sup! I'm Beam, Y3 Computer Science student at National University of Singapore (NUS). I love cats, waffles and pancakes 🥞.
+> Hi! I'm Beam, Y3 Computer Science student at National University of Singapore (NUS). I love cats, waffles and pancakes.
 
 #### Interests
 - High Performance Computing (HPC)
-- A fair bit of Networking
+- CPU Micro-Optimization (prolly motivated by [CS4223](https://nusmods.com/courses/CS4223/multi-core-architectures))
 - A bit of Programming Languages Development 
 - Software Development (SWE)
-
-> Though I initially like graph algorithms (learning expanders from CS5275), graph algorithm research is out of my league.
-
 
 ---
 
@@ -57,7 +54,7 @@ and streamlined access to exclusive benefits.
 
 **CS2105 Teaching Assistant** <br>
 <small>AY 26/27 Sem 1</small><br>
-Conduct two weekly tutorial sessions. Demo cool networking stuff :/
+Conduct two weekly tutorial sessions. Demo cool networking stuff (e.g. `wireshark`).
 
 **CS2030s Teaching Assistant** <br>
 <small>AY 25/26 Sem 2, AY 26/27 Sem 1</small><br>
@@ -67,18 +64,17 @@ Conduct weekly two-hour lab sessions and provide feedback for assignments.
 <small>AY 25/26 Sem 1</small><br>
 Prepare studio materials and conduct weekly two-hour tutorial sessions for students. 
 Teach some cool programming language related concepts such as substitution-based interpreter and metacircular evaluator.
-You can read my blog [here](blogs/CS1101S.md).
-
-
 
 ## Open Source Contributions
 
 ### Source Academy
 **Enhancing Stepper (Reduction-based Substitutor)** <br>
-<small>Jan 2025 - May 2025 | [js-slang PR](https://github.com/source-academy/js-slang/pull/1742) |  [Frontend PR](https://github.com/source-academy/frontend/pull/3125) | [Mu term documentation](https://github.com/source-academy/js-slang/blob/master/src/tracer/tracer_supplementary_slides.pdf)</small>
+<small>Jan 2025 - May 2025 | [26th STePS](https://uvents.nus.edu.sg/event/26th-steps/module/CP3108/project/2), [js-slang PR](https://github.com/source-academy/js-slang/pull/1742) |  [Frontend PR](https://github.com/source-academy/frontend/pull/3125) </small>
 
-- Collaborated on the reimplementation of stepper, a step-by-step program execution visualization tool, adhering to [reduction logic](https://en.wikipedia.org/wiki/Lambda_calculus) to ensure correctness and enhance source code maintainability.<br>
+- Collaborated on the reimplementation of JavaScript stepper, a step-by-step program execution visualization tool, adhering to [reduction logic](https://en.wikipedia.org/wiki/Lambda_calculus) to ensure correctness and enhance source code maintainability.<br>
 - Creating a React custom code renderer from ESTree (inspired by [`react-ace`](https://www.npmjs.com/package/react-ace) and [`astring`](https://www.npmjs.com/package/astring) libraries) for the new stepper. You can try it out [here](https://sourceacademy.org/playground). Make sure that you select Source §1 or 2 and select the double arrow tab on the right to play with stepper.
+
+> Remark: This JavaScript stepper is deprecated in AY26/27 Sem 1 since CS1101S has changed its curriculum from JavaScript to Python. However, the new version of stepper is originally based on our implementation.
 
 ---
 
@@ -97,20 +93,31 @@ BOF is a BF interpreter with high level features such as variable declarations, 
 A backend for identifying strikethrough images by using generative adversarial network (GAN) model. This is a part of my Lenor internship.
 
 ---
-## High school competitions
-### Olympiads
-- **International Physics Olympiad (IPhO) - Silver Medal**<br>
+## Competitions
+
+### Undergraduate
+
+**9th APAC HPC-AI Competition (under Team Kent Ridge) | Meritous Award** 
+
+- Playaround with `simpleFoam` (a CFD solver) and make it faster on national HPC clusters (ASPIRE 2A, Gadi).
+
+> This is my first HPC competition. Despite being virtual-only, I have learned a lot about HPC-related concepts such as NUMA architectures, profiling (cough cough ... <del>claude</del> we write our own profiler), and funny ASPIRE 2A behaviors. I also met passionate teammates along the way. 
+
+### Highschool
+
+#### Olympiads
+- **International Physics Olympiad (IPhO) | Silver Medal**<br>
 <small> 2022 | Switzerland (Online) </small><br>
-- **Asian Physics Olympiad (APhO) - Honourable Mention**<br>
+- **Asian Physics Olympiad (APhO) | Honourable Mention**<br>
 <small> 2022 | India (Online) </small><br>
-- **Thailand Physics Olympiad (TPhO) - Gold Medal**<br>
+- **Thailand Physics Olympiad (TPhO) | Gold Medal**<br>
 <small> TPhO 20 | Thailand </small><br>
-- **Thailand Mathematics Olympiad (TMO) - Silver Medal**<br>
+- **Thailand Mathematics Olympiad (TMO) | Silver Medal**<br>
 <small> TMO 17, 18 | Thailand </small><br>
 
 > I did a fair bit of computational physics research in the past. However, looking back after taking parallel computing courses (check out [this](blogs/parallel.md)), I don't think what I've done is a good practice.
 
-### Mathematical Modeling
+#### Mathematical Modeling
 Mathematical modeling competition is a team competition that encourages students to come up with mathematical models to solve real-world problems under limited days (5 days for IMMC, 2 weeks for HiMCM). This is definitely one of my favourite types of competition. Props to all of my teammates for carrying the team!
 
 - **The 2022 International Mathematical Modeling Challenge (IMMC) - Outstanding Award**<br>
