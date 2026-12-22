@@ -1,0 +1,48 @@
+/* Theme for the standalone teaching materials pages (overrides/teaching.html) */
+
+:root {
+  --teaching-color: #5048a8;
+}
+
+[data-md-color-scheme][data-md-color-primary] {
+  --md-text-font-family: Helvetica, Arial, sans-serif;
+  --md-primary-fg-color: var(--teaching-color);
+  --md-accent-fg-color: #7a72d0;
+  --md-typeset-a-color: var(--teaching-color);
+}
+
+[data-md-color-scheme="slate"][data-md-color-primary] {
+  --md-accent-fg-color: #c5c1f5;
+  --md-typeset-a-color: #a7a1ee;
+}
+
+[data-md-color-primary] .teaching-header {
+  background-color: var(--teaching-color);
+  color: #fff;
+}
+
+.teaching-header .md-header__inner {
+  justify-content: space-between;
+}
+
+.teaching-header__links {
+  display: flex;
+  gap: 1.2rem;
+  padding: 0 0.6rem;
+  font-size: 0.7rem;
+  white-space: nowrap;
+}
+
+.teaching-header__links a {
+  padding: 0.6rem 0;
+  opacity: 0.75;
+}
+
+.teaching-header__links a:hover,
+.teaching-header__links a[aria-current] {
+  opacity: 1;
+}
+
+.teaching-header__links a:first-child {
+  font-weight: 700;
+}

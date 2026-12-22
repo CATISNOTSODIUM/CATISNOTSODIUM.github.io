@@ -52,6 +52,8 @@ and streamlined access to exclusive benefits.
 
 ## Teaching Assistant
 
+You can find my past teaching materials [here](teaching-materials/index.md).
+
 **CS2105 Teaching Assistant** <br>
 <small>AY 26/27 Sem 1</small><br>
 Conduct two weekly tutorial sessions. Demo cool networking stuff (e.g. `wireshark`).

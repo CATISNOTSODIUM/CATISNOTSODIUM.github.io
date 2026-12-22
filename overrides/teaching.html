@@ -1,0 +1,42 @@
+{% extends "main.html" %}
+
+<!--
+  Standalone template for the teaching materials pages.
+  Enabled per-page via `template: teaching.html` in the page front matter.
+  Has its own header and no links back to the main site.
+-->
+
+{% block htmltitle %}
+  <title>{{ page.title | striptags }}</title>
+{% endblock %}
+
+{% block fonts %}
+  <style>:root{--md-text-font:"Helvetica";--md-code-font:"Menlo"}</style>
+{% endblock %}
+
+{% block extrahead %}
+  <link rel="stylesheet" href="{{ 'stylesheets/teaching.css' | url }}">
+{% endblock %}
+
+{% block header %}
+  {% set links = [
+    ("Teaching Materials", "teaching-materials/"),
+    ("CS1101S", "teaching-materials/CS1101S/"),
+    ("CS2105", "teaching-materials/CS2105/"),
+  ] %}
+  <header class="md-header teaching-header" data-md-component="header">
+    <nav class="md-header__inner md-grid" aria-label="Teaching materials">
+      <div class="teaching-header__links">
+        {% for title, path in links %}
+          <a href="{{ path | url }}" {% if page.url == path %}aria-current="page"{% endif %}>{{ title }}</a>
+        {% endfor %}
+      </div>
+      {% include "partials/palette.html" %}
+    </nav>
+    {% include "partials/javascripts/palette.html" %}
+  </header>
+{% endblock %}
+
+{% block tabs %}{% endblock %}
+{% block site_nav %}{% endblock %}
+{% block footer %}{% endblock %}
